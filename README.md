@@ -248,6 +248,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Graph Theory
 |  |
 | ------- |
+| [1791-find-center-of-star-graph](https://github.com/VivekBabar/Leetcode/tree/master/1791-find-center-of-star-graph) |
 | [2097-valid-arrangement-of-pairs](https://github.com/VivekBabar/Leetcode/tree/master/2097-valid-arrangement-of-pairs) |
 ## Eulerian Circuit
 |  |
